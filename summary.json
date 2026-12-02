@@ -2,52 +2,52 @@
   {
     "name": "Google",
     "status": "up",
-    "time": 263,
+    "time": 261,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:26.239Z"
+    "last_checked_at": "2026-12-02T02:02:26.239Z"
   },
   {
     "name": "Wikipedia",
     "status": "up",
-    "time": 390,
+    "time": 351,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:28.761Z"
+    "last_checked_at": "2026-12-02T02:02:28.761Z"
   },
   {
     "name": "Hacker News",
     "status": "up",
-    "time": 230,
+    "time": 515,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:29.559Z"
+    "last_checked_at": "2026-12-02T02:02:29.559Z"
   },
   {
     "name": "abnzb",
     "status": "up",
-    "time": 203,
+    "time": 445,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:30.053Z"
+    "last_checked_at": "2026-12-02T02:02:30.054Z"
   },
   {
     "name": "NZBGrabit",
     "status": "up",
-    "time": 324,
+    "time": 445,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:30.925Z"
+    "last_checked_at": "2026-12-02T02:02:30.926Z"
   },
   {
     "name": "omgwtfnzbs",
@@ -57,67 +57,67 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:31.878Z"
+    "last_checked_at": "2026-12-02T02:02:31.878Z"
   },
   {
     "name": "althub",
     "status": "up",
-    "time": 304,
+    "time": 568,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:32.247Z"
+    "last_checked_at": "2026-12-02T02:02:32.248Z"
   },
   {
     "name": "binsearch",
     "status": "up",
-    "time": 495,
+    "time": 532,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:33.198Z"
+    "last_checked_at": "2026-12-02T02:02:33.199Z"
   },
   {
     "name": "birds-of-binaries",
     "status": "up",
-    "time": 1084,
+    "time": 713,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:33.921Z"
+    "last_checked_at": "2026-12-02T02:02:33.922Z"
   },
   {
     "name": "bluraynzb",
     "status": "up",
-    "time": 2616,
+    "time": 1844,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:34.345Z"
+    "last_checked_at": "2026-12-02T02:02:34.345Z"
   },
   {
     "name": "dognzb",
     "status": "up",
-    "time": 747,
+    "time": 961,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:35.235Z"
+    "last_checked_at": "2026-12-02T02:02:35.235Z"
   },
   {
     "name": "easy-leech",
     "status": "up",
-    "time": 181,
+    "time": 314,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:36.186Z"
+    "last_checked_at": "2026-12-02T02:02:36.187Z"
   },
   {
     "name": "elitenzb",
@@ -127,7 +127,7 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:36.516Z"
+    "last_checked_at": "2026-12-02T02:02:36.517Z"
   },
   {
     "name": "fileleechers",
@@ -137,27 +137,27 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:37.190Z"
+    "last_checked_at": "2026-12-02T02:02:37.190Z"
   },
   {
     "name": "gingadaddy",
     "status": "up",
-    "time": 978,
-    "uptimeDay": "66.67",
+    "time": 593,
+    "uptimeDay": "70.83",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:37.612Z"
+    "last_checked_at": "2026-12-02T02:02:37.612Z"
   },
   {
     "name": "headphones-vip",
     "status": "up",
-    "time": 921,
+    "time": 645,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:38.523Z"
+    "last_checked_at": "2026-12-02T02:02:38.523Z"
   },
   {
     "name": "house-of-usenet",
@@ -167,47 +167,47 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:39.113Z"
+    "last_checked_at": "2026-12-02T02:02:39.113Z"
   },
   {
     "name": "miatrix",
     "status": "up",
-    "time": 851,
+    "time": 729,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:40.020Z"
+    "last_checked_at": "2026-12-02T02:02:40.021Z"
   },
   {
     "name": "newzfinders",
     "status": "up",
-    "time": 1545,
+    "time": 1511,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:40.981Z"
+    "last_checked_at": "2026-12-02T02:02:40.982Z"
   },
   {
     "name": "ninjacentral",
     "status": "up",
-    "time": 961,
+    "time": 606,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:41.334Z"
+    "last_checked_at": "2026-12-02T02:02:41.335Z"
   },
   {
     "name": "nzbking",
     "status": "up",
-    "time": 873,
+    "time": 868,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:41.829Z"
+    "last_checked_at": "2026-12-02T02:02:41.828Z"
   },
   {
     "name": "nzbnation",
@@ -217,7 +217,7 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:42.762Z"
+    "last_checked_at": "2026-12-02T02:02:42.763Z"
   },
   {
     "name": "NZB Su",
@@ -227,17 +227,17 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:43.153Z"
+    "last_checked_at": "2026-12-02T02:02:43.152Z"
   },
   {
     "name": "nzbwolf",
     "status": "up",
-    "time": 724,
+    "time": 689,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:43.977Z"
+    "last_checked_at": "2026-12-02T02:02:43.977Z"
   },
   {
     "name": "nzbcave",
@@ -247,87 +247,87 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:44.808Z"
+    "last_checked_at": "2026-12-02T02:02:44.811Z"
   },
   {
     "name": "nzbfinder",
     "status": "up",
-    "time": 568,
+    "time": 529,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:45.446Z"
+    "last_checked_at": "2026-12-02T02:02:45.446Z"
   },
   {
     "name": "nzbforyou",
     "status": "up",
-    "time": 588,
+    "time": 431,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:46.229Z"
+    "last_checked_at": "2026-12-02T02:02:46.229Z"
   },
   {
     "name": "nzbgeek",
     "status": "up",
-    "time": 1118,
+    "time": 812,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:46.925Z"
+    "last_checked_at": "2026-12-02T02:02:46.926Z"
   },
   {
     "name": "nzbhunter",
     "status": "up",
-    "time": 784,
+    "time": 827,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:47.717Z"
+    "last_checked_at": "2026-12-02T02:02:47.717Z"
   },
   {
     "name": "nzbindex",
     "status": "up",
-    "time": 766,
+    "time": 772,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:48.618Z"
+    "last_checked_at": "2026-12-02T02:02:48.619Z"
   },
   {
     "name": "NZBIndex.nl",
     "status": "up",
-    "time": 1723,
+    "time": 1539,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:49.367Z"
+    "last_checked_at": "2026-12-02T02:02:49.368Z"
   },
   {
     "name": "nzbnoob",
     "status": "up",
-    "time": 710,
+    "time": 725,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:49.717Z"
+    "last_checked_at": "2026-12-02T02:02:49.717Z"
   },
   {
     "name": "nzbplanet",
     "status": "up",
-    "time": 578,
+    "time": 4554,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:50.689Z"
+    "last_checked_at": "2026-12-02T02:02:50.691Z"
   },
   {
     "name": "nzbstars",
@@ -337,67 +337,67 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:51.174Z"
+    "last_checked_at": "2026-12-02T02:02:51.175Z"
   },
   {
     "name": "nzbxs",
     "status": "up",
-    "time": 685,
+    "time": 791,
     "uptimeDay": "75.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:07:51.692Z"
+    "last_checked_at": "2026-12-02T02:07:51.693Z"
   },
   {
     "name": "pourcesoir",
     "status": "up",
-    "time": 9517,
+    "time": 851,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:52.198Z"
+    "last_checked_at": "2026-12-02T02:02:52.199Z"
   },
   {
     "name": "scenenzbs",
     "status": "up",
-    "time": 1942,
+    "time": 1964,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:53.031Z"
+    "last_checked_at": "2026-12-02T02:02:53.030Z"
   },
   {
     "name": "Sky of Usenet",
     "status": "up",
-    "time": 1144,
+    "time": 835,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:53.820Z"
+    "last_checked_at": "2026-12-02T02:02:53.820Z"
   },
   {
     "name": "tabula-rasa",
     "status": "up",
-    "time": 516,
+    "time": 597,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:54.373Z"
+    "last_checked_at": "2026-12-02T02:02:54.374Z"
   },
   {
     "name": "The Hive",
     "status": "up",
-    "time": 1521,
+    "time": 1618,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:54.738Z"
+    "last_checked_at": "2026-12-02T02:02:54.738Z"
   },
   {
     "name": "Usenet Hub",
@@ -407,86 +407,86 @@
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:55.313Z"
+    "last_checked_at": "2026-12-02T02:02:55.314Z"
   },
   {
     "name": "usenetcrawler",
     "status": "up",
-    "time": 1020,
+    "time": 896,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:55.887Z"
+    "last_checked_at": "2026-12-02T02:02:55.888Z"
   },
   {
     "name": "usenethd",
     "status": "up",
-    "time": 1222,
+    "time": 1246,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:56.380Z"
+    "last_checked_at": "2026-12-02T02:02:56.381Z"
   },
   {
     "name": "IPv6 test",
     "status": "up",
-    "time": 89,
+    "time": 81,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:56.877Z"
+    "last_checked_at": "2026-12-02T02:02:56.877Z"
   },
   {
     "name": "binzb",
     "status": "up",
-    "time": 374,
+    "time": 331,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:57.739Z"
+    "last_checked_at": "2026-12-02T02:02:57.740Z"
   },
   {
     "name": "brothers-of-usenet",
     "status": "up",
-    "time": 244,
+    "time": 228,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:58.709Z"
+    "last_checked_at": "2026-12-02T02:02:58.710Z"
   },
   {
     "name": "FileSharingTalk",
     "status": "up",
-    "time": 227,
+    "time": 183,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:02:59.412Z"
+    "last_checked_at": "2026-12-02T02:02:59.411Z"
   },
   {
     "name": "findnzb",
     "status": "up",
-    "time": 176,
+    "time": 293,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:03:00.297Z"
+    "last_checked_at": "2026-12-02T02:03:00.298Z"
   },
   {
     "name": "digital-carnage",
     "status": "up",
-    "time": 325,
+    "time": 105,
     "uptimeDay": "100.00",
     "uptimeWeek": null,
     "uptimeMonth": null,
     "uptimeYear": null,
-    "last_checked_at": "2026-12-02T01:03:10.042Z"
+    "last_checked_at": "2026-12-02T02:03:10.043Z"
   }
 ]
